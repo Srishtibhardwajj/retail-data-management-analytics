@@ -1,0 +1,47 @@
+[
+  {
+    "product_id": 1,
+    "category": "Tops",
+    "price": 600
+  },
+  {
+    "product_id": 2,
+    "category": "Jeans",
+    "price": 700
+  },
+  {
+    "product_id": 3,
+    "category": "Shoes",
+    "price": 800
+  },
+  {
+    "product_id": 4,
+    "category": "Tops",
+    "price": 900
+  },
+  {
+    "product_id": 5,
+    "category": "Jeans",
+    "price": 1000
+  },
+  {
+    "product_id": 6,
+    "category": "Shoes",
+    "price": 1100
+  },
+  {
+    "product_id": 7,
+    "category": "Tops",
+    "price": 1200
+  },
+  {
+    "product_id": 8,
+    "category": "Jeans",
+    "price": 1300
+  },
+  {
+    "product_id": 9,
+    "category": "Shoes",
+    "price": 1400
+  }
+]
