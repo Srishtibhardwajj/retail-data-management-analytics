@@ -1,0 +1,30 @@
+{
+  "top5": [
+    {
+      "order_id": 3,
+      "quantity": 3
+    },
+    {
+      "order_id": 6,
+      "quantity": 3
+    },
+    {
+      "order_id": 11,
+      "quantity": 3
+    },
+    {
+      "order_id": 13,
+      "quantity": 3
+    },
+    {
+      "order_id": 19,
+      "quantity": 3
+    }
+  ],
+  "cancelled": 12,
+  "revenue": {
+    "Tops": 38700,
+    "Jeans": 31400,
+    "Shoes": 24000
+  }
+}
